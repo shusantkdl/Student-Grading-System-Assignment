@@ -1,0 +1,7 @@
+C:\Users\Lenovo\Desktop\Assignment of csdf first tri1\Assignment of introduction of program\Grading system of student\Gradingsystemofstudent\bin\Debug\Gradingsystemofstudent.exe.config
+C:\Users\Lenovo\Desktop\Assignment of csdf first tri1\Assignment of introduction of program\Grading system of student\Gradingsystemofstudent\bin\Debug\Gradingsystemofstudent.exe
+C:\Users\Lenovo\Desktop\Assignment of csdf first tri1\Assignment of introduction of program\Grading system of student\Gradingsystemofstudent\bin\Debug\Gradingsystemofstudent.pdb
+C:\Users\Lenovo\Desktop\Assignment of csdf first tri1\Assignment of introduction of program\Grading system of student\Gradingsystemofstudent\obj\Debug\Gradingsystemofstudent.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\Assignment of csdf first tri1\Assignment of introduction of program\Grading system of student\Gradingsystemofstudent\obj\Debug\Gradingsystemofstudent.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\Assignment of csdf first tri1\Assignment of introduction of program\Grading system of student\Gradingsystemofstudent\obj\Debug\Gradingsystemofstudent.exe
+C:\Users\Lenovo\Desktop\Assignment of csdf first tri1\Assignment of introduction of program\Grading system of student\Gradingsystemofstudent\obj\Debug\Gradingsystemofstudent.pdb

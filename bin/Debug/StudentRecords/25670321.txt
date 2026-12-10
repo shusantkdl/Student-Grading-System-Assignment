@@ -1,0 +1,9 @@
+===== Student Record =====
+Student ID: 25670321
+Name: Shusant Kandel
+
+----- Initial Marks Entry -----
+Date Recorded: 27/04/2026 00:25
+Marks: 87, 88, 55, 59, 63, 54
+Average: 67.67
+Result: Student has passed

@@ -1,0 +1,9 @@
+===== Student Record =====
+Student ID: 80797780
+Name: Lazna Shrestha
+
+----- Initial Marks Entry -----
+Date Recorded: 25/04/2026 19:14
+Marks: 88, 85, 86, 87, 84, 83
+Average: 85.50
+Result: Student has passed

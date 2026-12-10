@@ -1,0 +1,3 @@
+===== Student Record =====
+Student ID: 86967028
+Name: Shusant kandel
